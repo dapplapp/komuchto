@@ -1,0 +1,19 @@
+{
+  "name": "КомуЧто",
+  "short_name": "КомуЧто",
+  "description": "КомуЧто — аренда вещей у соседа, обмен и передача даром. Платформа не является стороной сделки.",
+  "lang": "ru",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f7f8fa",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "/icons/mark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
